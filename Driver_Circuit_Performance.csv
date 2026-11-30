@@ -1,0 +1,923 @@
+Driver,Track,Races,Avg_Starting_Position,Avg_Finishing_Position,Avg_Net_Positions
+Alexander Albon,70th Anniversary,1,9.0,5.0,4.0
+Alexander Albon,Abu Dhabi,5,14.6,11.6,3.0
+Alexander Albon,Australia,3,12.67,8.67,4.0
+Alexander Albon,Austria,4,11.25,12.75,-1.5
+Alexander Albon,Azerbaijan,4,14.25,11.0,3.25
+Alexander Albon,Bahrain,5,12.2,10.6,1.6
+Alexander Albon,Belgium,5,8.2,9.6,-1.4
+Alexander Albon,Brazil,2,15.5,13.0,2.5
+Alexander Albon,Canada,2,10.5,10.0,0.5
+Alexander Albon,China,2,12.0,9.5,2.5
+Alexander Albon,Emilia Romagna,2,12.0,13.0,-1.0
+Alexander Albon,Emilia-Romagna,1,7.0,5.0,2.0
+Alexander Albon,France,1,13.0,13.0,0.0
+Alexander Albon,Great Britain,4,10.5,8.25,2.25
+Alexander Albon,Hungary,5,15.6,12.4,3.2
+Alexander Albon,Italy,4,9.5,9.5,0.0
+Alexander Albon,Japan,1,9.0,9.0,0.0
+Alexander Albon,Las Vegas,1,5.0,12.0,-7.0
+Alexander Albon,Mexico,3,16.0,11.0,5.0
+Alexander Albon,Miami,4,12.5,11.5,1.0
+Alexander Albon,Monaco,3,10.67,10.67,0.0
+Alexander Albon,Netherlands,4,13.25,9.75,3.5
+Alexander Albon,Portugal,1,6.0,12.0,-6.0
+Alexander Albon,Qatar,3,14.33,13.0,1.33
+Alexander Albon,Russia,1,15.0,10.0,5.0
+Alexander Albon,Sakhir,1,12.0,6.0,6.0
+Alexander Albon,Saudi Arabia,3,13.0,11.33,1.67
+Alexander Albon,Singapore,2,17.0,12.5,4.5
+Alexander Albon,Spain,4,15.5,15.0,0.5
+Alexander Albon,Styria,1,6.0,4.0,2.0
+Alexander Albon,Turkey,1,4.0,7.0,-3.0
+Alexander Albon,Tuscany,1,4.0,3.0,1.0
+Alexander Albon,United States,4,13.75,13.0,0.75
+Antonio Giovinazzi,70th Anniversary,1,19.0,17.0,2.0
+Antonio Giovinazzi,Abu Dhabi,1,14.0,16.0,-2.0
+Antonio Giovinazzi,Austria,2,16.5,11.5,5.0
+Antonio Giovinazzi,Azerbaijan,1,20.0,11.0,9.0
+Antonio Giovinazzi,Bahrain,2,14.0,14.0,0.0
+Antonio Giovinazzi,Belgium,1,14.0,13.0,1.0
+Antonio Giovinazzi,Brazil,1,13.0,14.0,-1.0
+Antonio Giovinazzi,Eifel,1,14.0,10.0,4.0
+Antonio Giovinazzi,Emilia Romagna,2,18.5,12.0,6.5
+Antonio Giovinazzi,France,1,13.0,15.0,-2.0
+Antonio Giovinazzi,Great Britain,2,15.0,13.5,1.5
+Antonio Giovinazzi,Hungary,2,16.5,15.0,1.5
+Antonio Giovinazzi,Italy,2,12.5,14.5,-2.0
+Antonio Giovinazzi,Mexico,1,11.0,11.0,0.0
+Antonio Giovinazzi,Monaco,1,10.0,10.0,0.0
+Antonio Giovinazzi,Netherlands,1,7.0,14.0,-7.0
+Antonio Giovinazzi,Portugal,2,14.5,13.5,1.0
+Antonio Giovinazzi,Qatar,1,18.0,15.0,3.0
+Antonio Giovinazzi,Russia,2,17.0,13.5,3.5
+Antonio Giovinazzi,Sakhir,1,14.0,13.0,1.0
+Antonio Giovinazzi,Saudi Arabia,1,10.0,9.0,1.0
+Antonio Giovinazzi,Spain,2,17.0,15.5,1.5
+Antonio Giovinazzi,Styria,2,17.0,14.5,2.5
+Antonio Giovinazzi,Turkey,1,16.0,11.0,5.0
+Antonio Giovinazzi,United States,1,12.0,11.0,1.0
+Carlos Sainz,70th Anniversary,1,12.0,13.0,-1.0
+Carlos Sainz,Abu Dhabi,6,7.67,7.67,0.0
+Carlos Sainz,Australia,2,3.5,6.5,-3.0
+Carlos Sainz,Austria,4,6.25,4.75,1.5
+Carlos Sainz,Azerbaijan,4,3.5,8.5,-5.0
+Carlos Sainz,Bahrain,5,6.8,4.4,2.4
+Carlos Sainz,Belgium,4,9.0,9.25,-0.25
+Carlos Sainz,Brazil,4,8.0,7.0,1.0
+Carlos Sainz,Canada,3,10.0,5.67,4.33
+Carlos Sainz,China,2,11.0,7.5,3.5
+Carlos Sainz,Eifel,1,10.0,5.0,5.0
+Carlos Sainz,Emilia Romagna,3,8.33,5.67,2.67
+Carlos Sainz,Emilia-Romagna,1,6.0,8.0,-2.0
+Carlos Sainz,France,2,12.0,8.0,4.0
+Carlos Sainz,Great Britain,6,6.5,7.83,-1.33
+Carlos Sainz,Hungary,6,9.0,7.33,1.67
+Carlos Sainz,Italy,6,7.67,5.0,2.67
+Carlos Sainz,Japan,3,8.33,7.67,0.67
+Carlos Sainz,Las Vegas,3,5.67,4.67,1.0
+Carlos Sainz,Mexico,5,5.2,6.6,-1.4
+Carlos Sainz,Miami,4,3.5,5.5,-2.0
+Carlos Sainz,Monaco,5,4.8,5.0,-0.2
+Carlos Sainz,Netherlands,5,6.8,7.6,-0.8
+Carlos Sainz,Portugal,2,6.0,8.5,-2.5
+Carlos Sainz,Qatar,3,6.33,5.33,1.0
+Carlos Sainz,Russia,1,2.0,3.0,-1.0
+Carlos Sainz,Sakhir,1,8.0,4.0,4.0
+Carlos Sainz,Saudi Arabia,4,7.0,6.25,0.75
+Carlos Sainz,Singapore,4,8.25,5.25,3.0
+Carlos Sainz,Spain,6,6.83,7.0,-0.17
+Carlos Sainz,Styria,2,7.5,7.5,0.0
+Carlos Sainz,Turkey,2,17.0,6.5,10.5
+Carlos Sainz,United States,3,4.0,4.0,0.0
+Charles Leclerc,70th Anniversary,1,8.0,4.0,4.0
+Charles Leclerc,Abu Dhabi,6,8.0,5.67,2.33
+Charles Leclerc,Australia,3,4.0,3.67,0.33
+Charles Leclerc,Austria,6,5.17,4.5,0.67
+Charles Leclerc,Azerbaijan,4,3.25,4.5,-1.25
+Charles Leclerc,Bahrain,5,4.2,5.0,-0.8
+Charles Leclerc,Belgium,6,7.0,6.17,0.83
+Charles Leclerc,Brazil,3,5.67,4.67,1.0
+Charles Leclerc,Canada,3,12.33,4.67,7.67
+Charles Leclerc,China,1,6.0,4.0,2.0
+Charles Leclerc,Eifel,1,4.0,7.0,-3.0
+Charles Leclerc,Emilia Romagna,4,4.0,4.5,-0.5
+Charles Leclerc,Emilia-Romagna,1,11.0,6.0,5.0
+Charles Leclerc,France,1,7.0,16.0,-9.0
+Charles Leclerc,Great Britain,6,5.33,7.67,-2.33
+Charles Leclerc,Hungary,5,4.4,6.4,-2.0
+Charles Leclerc,Italy,5,3.4,3.0,0.4
+Charles Leclerc,Japan,4,4.5,3.75,0.75
+Charles Leclerc,Las Vegas,3,4.67,3.33,1.33
+Charles Leclerc,Mexico,5,4.4,3.8,0.6
+Charles Leclerc,Miami,4,4.5,4.75,-0.25
+Charles Leclerc,Monaco,4,2.5,3.25,-0.75
+Charles Leclerc,Netherlands,3,4.33,3.67,0.67
+Charles Leclerc,Portugal,2,6.0,5.0,1.0
+Charles Leclerc,Qatar,4,8.25,5.75,2.5
+Charles Leclerc,Russia,2,14.5,10.5,4.0
+Charles Leclerc,Saudi Arabia,5,4.8,4.4,0.4
+Charles Leclerc,Singapore,4,5.0,4.25,0.75
+Charles Leclerc,Spain,4,8.75,5.75,3.0
+Charles Leclerc,Styria,1,7.0,7.0,0.0
+Charles Leclerc,Turkey,2,7.5,4.0,3.5
+Charles Leclerc,Tuscany,1,5.0,8.0,-3.0
+Charles Leclerc,United States,4,5.75,2.75,3.0
+Daniel Ricciardo,70th Anniversary,1,5.0,14.0,-9.0
+Daniel Ricciardo,Abu Dhabi,4,12.25,9.75,2.5
+Daniel Ricciardo,Australia,2,12.5,9.0,3.5
+Daniel Ricciardo,Austria,3,11.67,8.33,3.33
+Daniel Ricciardo,Azerbaijan,3,13.0,10.0,3.0
+Daniel Ricciardo,Bahrain,4,11.0,10.25,0.75
+Daniel Ricciardo,Belgium,5,9.4,9.8,-0.4
+Daniel Ricciardo,Brazil,1,17.0,13.0,4.0
+Daniel Ricciardo,Canada,2,7.0,9.5,-2.5
+Daniel Ricciardo,Eifel,1,6.0,3.0,3.0
+Daniel Ricciardo,Emilia Romagna,4,6.5,10.0,-3.5
+Daniel Ricciardo,France,2,9.5,7.5,2.0
+Daniel Ricciardo,Great Britain,4,10.75,8.75,2.0
+Daniel Ricciardo,Hungary,5,10.6,11.8,-1.2
+Daniel Ricciardo,Italy,3,7.0,6.67,0.33
+Daniel Ricciardo,Japan,1,11.0,11.0,0.0
+Daniel Ricciardo,Las Vegas,1,14.0,14.0,0.0
+Daniel Ricciardo,Mexico,3,7.33,8.67,-1.33
+Daniel Ricciardo,Miami,2,17.0,14.0,3.0
+Daniel Ricciardo,Monaco,3,12.67,12.33,0.33
+Daniel Ricciardo,Netherlands,3,13.33,13.33,0.0
+Daniel Ricciardo,Portugal,2,13.0,9.0,4.0
+Daniel Ricciardo,Qatar,1,14.0,12.0,2.0
+Daniel Ricciardo,Russia,2,5.0,4.5,0.5
+Daniel Ricciardo,Sakhir,1,7.0,5.0,2.0
+Daniel Ricciardo,Saudi Arabia,2,12.5,10.5,2.0
+Daniel Ricciardo,Singapore,2,16.0,11.5,4.5
+Daniel Ricciardo,Spain,4,11.75,11.0,0.75
+Daniel Ricciardo,Styria,2,10.5,10.5,0.0
+Daniel Ricciardo,Turkey,2,12.5,11.5,1.0
+Daniel Ricciardo,Tuscany,1,8.0,4.0,4.0
+Daniel Ricciardo,United States,3,11.67,12.0,-0.33
+Daniil Kvyat,70th Anniversary,1,16.0,10.0,6.0
+Daniil Kvyat,Abu Dhabi,1,7.0,11.0,-4.0
+Daniil Kvyat,Austria,1,13.0,12.0,1.0
+Daniil Kvyat,Bahrain,1,10.0,11.0,-1.0
+Daniil Kvyat,Belgium,1,11.0,11.0,0.0
+Daniil Kvyat,Eifel,1,13.0,15.0,-2.0
+Daniil Kvyat,Emilia Romagna,1,8.0,4.0,4.0
+Daniil Kvyat,Hungary,1,17.0,12.0,5.0
+Daniil Kvyat,Italy,1,11.0,9.0,2.0
+Daniil Kvyat,Portugal,1,13.0,19.0,-6.0
+Daniil Kvyat,Russia,1,11.0,8.0,3.0
+Daniil Kvyat,Sakhir,1,6.0,7.0,-1.0
+Daniil Kvyat,Spain,1,12.0,12.0,0.0
+Daniil Kvyat,Styria,1,13.0,10.0,3.0
+Daniil Kvyat,Turkey,1,16.0,12.0,4.0
+Daniil Kvyat,Tuscany,1,12.0,7.0,5.0
+Esteban Ocon,70th Anniversary,1,14.0,8.0,6.0
+Esteban Ocon,Abu Dhabi,5,9.4,8.8,0.6
+Esteban Ocon,Australia,4,13.25,12.5,0.75
+Esteban Ocon,Austria,5,11.8,9.8,2.0
+Esteban Ocon,Azerbaijan,4,18.0,13.5,4.5
+Esteban Ocon,Bahrain,5,13.4,10.8,2.6
+Esteban Ocon,Belgium,6,10.67,8.5,2.17
+Esteban Ocon,Brazil,5,12.4,8.0,4.4
+Esteban Ocon,Canada,4,11.25,8.25,3.0
+Esteban Ocon,China,2,12.0,8.0,4.0
+Esteban Ocon,Emilia Romagna,3,12.33,12.33,0.0
+Esteban Ocon,France,2,10.5,11.0,-0.5
+Esteban Ocon,Great Britain,4,12.5,11.0,1.5
+Esteban Ocon,Hungary,5,12.6,11.6,1.0
+Esteban Ocon,Italy,5,13.6,11.6,2.0
+Esteban Ocon,Japan,4,13.0,11.5,1.5
+Esteban Ocon,Las Vegas,3,13.33,10.0,3.33
+Esteban Ocon,Mexico,5,15.0,10.6,4.4
+Esteban Ocon,Miami,4,12.5,9.75,2.75
+Esteban Ocon,Monaco,4,8.0,7.75,0.25
+Esteban Ocon,Netherlands,5,13.8,10.6,3.2
+Esteban Ocon,Portugal,2,8.5,7.5,1.0
+Esteban Ocon,Qatar,3,11.0,9.0,2.0
+Esteban Ocon,Russia,2,8.0,10.5,-2.5
+Esteban Ocon,Sakhir,1,11.0,2.0,9.0
+Esteban Ocon,Saudi Arabia,5,11.2,9.0,2.2
+Esteban Ocon,Singapore,2,16.0,15.5,0.5
+Esteban Ocon,Spain,6,10.33,10.5,-0.17
+Esteban Ocon,Styria,1,17.0,14.0,3.0
+Esteban Ocon,Turkey,2,9.5,10.5,-1.0
+Esteban Ocon,United States,3,16.33,14.67,1.67
+Fernando Alonso,Abu Dhabi,4,8.0,7.5,0.5
+Fernando Alonso,Australia,3,8.0,9.33,-1.33
+Fernando Alonso,Austria,5,13.2,10.0,3.2
+Fernando Alonso,Azerbaijan,5,8.4,7.6,0.8
+Fernando Alonso,Bahrain,4,8.0,9.0,-1.0
+Fernando Alonso,Belgium,5,10.4,9.2,1.2
+Fernando Alonso,Brazil,5,10.6,9.0,1.6
+Fernando Alonso,Canada,4,4.0,6.0,-2.0
+Fernando Alonso,China,1,3.0,7.0,-4.0
+Fernando Alonso,Emilia Romagna,2,17.5,14.5,3.0
+Fernando Alonso,Emilia-Romagna,1,5.0,11.0,-6.0
+Fernando Alonso,France,2,8.0,7.0,1.0
+Fernando Alonso,Great Britain,5,8.0,7.2,0.8
+Fernando Alonso,Hungary,5,7.0,7.4,-0.4
+Fernando Alonso,Italy,3,10.33,9.33,1.0
+Fernando Alonso,Japan,4,8.5,8.0,0.5
+Fernando Alonso,Las Vegas,3,10.67,10.33,0.33
+Fernando Alonso,Mexico,2,10.5,14.0,-3.5
+Fernando Alonso,Miami,4,11.25,9.5,1.75
+Fernando Alonso,Monaco,4,10.0,8.25,1.75
+Fernando Alonso,Netherlands,5,8.8,6.4,2.4
+Fernando Alonso,Portugal,1,13.0,8.0,5.0
+Fernando Alonso,Qatar,4,5.75,5.75,0.0
+Fernando Alonso,Russia,1,6.0,6.0,0.0
+Fernando Alonso,Saudi Arabia,4,8.0,8.0,0.0
+Fernando Alonso,Singapore,3,8.0,10.0,-2.0
+Fernando Alonso,Spain,5,11.6,10.8,0.8
+Fernando Alonso,Styria,1,8.0,9.0,-1.0
+Fernando Alonso,Turkey,1,5.0,16.0,-11.0
+Fernando Alonso,United States,3,10.33,10.0,0.33
+Franco Colapinto,Abu Dhabi,1,20.0,20.0,0.0
+Franco Colapinto,Austria,1,14.0,15.0,-1.0
+Franco Colapinto,Azerbaijan,2,12.0,13.5,-1.5
+Franco Colapinto,Belgium,1,15.0,19.0,-4.0
+Franco Colapinto,Brazil,1,16.0,15.0,1.0
+Franco Colapinto,Canada,1,10.0,13.0,-3.0
+Franco Colapinto,Emilia-Romagna,1,16.0,16.0,0.0
+Franco Colapinto,Hungary,1,14.0,18.0,-4.0
+Franco Colapinto,Italy,2,17.5,14.5,3.0
+Franco Colapinto,Las Vegas,2,17.5,14.5,3.0
+Franco Colapinto,Mexico,2,18.0,14.0,4.0
+Franco Colapinto,Monaco,1,18.0,13.0,5.0
+Franco Colapinto,Netherlands,1,16.0,11.0,5.0
+Franco Colapinto,Qatar,1,20.0,14.0,6.0
+Franco Colapinto,Singapore,2,14.0,13.5,0.5
+Franco Colapinto,Spain,1,18.0,15.0,3.0
+Franco Colapinto,United States,2,15.0,13.5,1.5
+Gabriel Bortoleto,Abu Dhabi,1,7.0,11.0,-4.0
+Gabriel Bortoleto,Austria,1,8.0,8.0,0.0
+Gabriel Bortoleto,Azerbaijan,1,13.0,11.0,2.0
+Gabriel Bortoleto,Bahrain,1,18.0,18.0,0.0
+Gabriel Bortoleto,Belgium,1,10.0,9.0,1.0
+Gabriel Bortoleto,Canada,1,15.0,14.0,1.0
+Gabriel Bortoleto,China,1,19.0,14.0,5.0
+Gabriel Bortoleto,Emilia-Romagna,1,14.0,18.0,-4.0
+Gabriel Bortoleto,Hungary,1,7.0,6.0,1.0
+Gabriel Bortoleto,Italy,1,7.0,8.0,-1.0
+Gabriel Bortoleto,Japan,1,17.0,19.0,-2.0
+Gabriel Bortoleto,Mexico,1,16.0,10.0,6.0
+Gabriel Bortoleto,Monaco,1,16.0,14.0,2.0
+Gabriel Bortoleto,Netherlands,1,13.0,15.0,-2.0
+Gabriel Bortoleto,Qatar,1,19.0,13.0,6.0
+Gabriel Bortoleto,Saudi Arabia,1,20.0,18.0,2.0
+Gabriel Bortoleto,Singapore,1,14.0,17.0,-3.0
+Gabriel Bortoleto,Spain,1,12.0,12.0,0.0
+Gabriel Bortoleto,United States,1,16.0,18.0,-2.0
+George Russell,70th Anniversary,1,15.0,18.0,-3.0
+George Russell,Abu Dhabi,5,7.2,6.6,0.6
+George Russell,Australia,3,5.67,7.67,-2.0
+George Russell,Austria,5,6.2,5.6,0.6
+George Russell,Azerbaijan,5,8.2,6.6,1.6
+George Russell,Bahrain,6,8.33,7.33,1.0
+George Russell,Belgium,4,5.25,4.25,1.0
+George Russell,Brazil,4,6.5,5.5,1.0
+George Russell,Canada,3,3.33,2.67,0.67
+George Russell,China,2,5.0,4.5,0.5
+George Russell,Emilia Romagna,2,8.5,5.5,3.0
+George Russell,Emilia-Romagna,1,3.0,7.0,-4.0
+George Russell,France,2,10.0,7.5,2.5
+George Russell,Great Britain,4,10.5,9.75,0.75
+George Russell,Hungary,6,11.5,7.67,3.83
+George Russell,Italy,6,7.83,7.17,0.67
+George Russell,Japan,4,7.5,6.75,0.75
+George Russell,Las Vegas,3,2.67,3.67,-1.0
+George Russell,Mexico,5,7.0,7.6,-0.6
+George Russell,Miami,4,7.5,5.0,2.5
+George Russell,Monaco,5,9.6,8.0,1.6
+George Russell,Netherlands,5,5.8,9.4,-3.6
+George Russell,Portugal,2,12.5,15.0,-2.5
+George Russell,Qatar,4,5.5,7.75,-2.25
+George Russell,Russia,2,8.0,14.0,-6.0
+George Russell,Sakhir,1,2.0,9.0,-7.0
+George Russell,Saudi Arabia,4,4.75,5.0,-0.25
+George Russell,Singapore,4,6.75,8.75,-2.0
+George Russell,Spain,6,9.5,7.5,2.0
+George Russell,Styria,1,11.0,16.0,-5.0
+George Russell,Turkey,2,16.5,15.5,1.0
+George Russell,Tuscany,1,18.0,11.0,7.0
+George Russell,United States,5,10.6,7.2,3.4
+Guanyu Zhou,Abu Dhabi,3,16.33,14.0,2.33
+Guanyu Zhou,Australia,3,16.67,11.67,5.0
+Guanyu Zhou,Austria,3,16.67,14.33,2.33
+Guanyu Zhou,Azerbaijan,1,17.0,14.0,3.0
+Guanyu Zhou,Bahrain,3,15.0,12.33,2.67
+Guanyu Zhou,Belgium,2,17.5,13.5,4.0
+Guanyu Zhou,Brazil,2,16.0,13.5,2.5
+Guanyu Zhou,Canada,3,16.67,13.0,3.67
+Guanyu Zhou,China,1,16.0,14.0,2.0
+Guanyu Zhou,Emilia Romagna,2,18.5,15.0,3.5
+Guanyu Zhou,France,1,16.0,16.0,0.0
+Guanyu Zhou,Great Britain,2,15.5,16.5,-1.0
+Guanyu Zhou,Hungary,3,11.67,16.0,-4.33
+Guanyu Zhou,Italy,3,15.0,14.0,1.0
+Guanyu Zhou,Japan,2,16.5,14.5,2.0
+Guanyu Zhou,Las Vegas,2,15.0,14.0,1.0
+Guanyu Zhou,Mexico,3,13.67,14.0,-0.33
+Guanyu Zhou,Miami,2,16.5,15.0,1.5
+Guanyu Zhou,Monaco,3,19.0,15.0,4.0
+Guanyu Zhou,Netherlands,2,15.5,18.0,-2.5
+Guanyu Zhou,Qatar,2,15.5,8.5,7.0
+Guanyu Zhou,Saudi Arabia,3,14.33,14.0,0.33
+Guanyu Zhou,Singapore,2,19.5,13.5,6.0
+Guanyu Zhou,Spain,2,14.0,11.0,3.0
+Guanyu Zhou,United States,3,16.0,14.67,1.33
+Isack Hadjar,Abu Dhabi,1,9.0,17.0,-8.0
+Isack Hadjar,Austria,1,13.0,12.0,1.0
+Isack Hadjar,Azerbaijan,1,8.0,10.0,-2.0
+Isack Hadjar,Bahrain,1,12.0,13.0,-1.0
+Isack Hadjar,Belgium,1,8.0,20.0,-12.0
+Isack Hadjar,Brazil,1,5.0,8.0,-3.0
+Isack Hadjar,Canada,1,12.0,16.0,-4.0
+Isack Hadjar,China,1,7.0,11.0,-4.0
+Isack Hadjar,Emilia-Romagna,1,9.0,9.0,0.0
+Isack Hadjar,Hungary,1,10.0,11.0,-1.0
+Isack Hadjar,Italy,1,19.0,10.0,9.0
+Isack Hadjar,Japan,1,7.0,8.0,-1.0
+Isack Hadjar,Las Vegas,1,8.0,6.0,2.0
+Isack Hadjar,Mexico,1,8.0,13.0,-5.0
+Isack Hadjar,Miami,1,11.0,11.0,0.0
+Isack Hadjar,Monaco,1,5.0,6.0,-1.0
+Isack Hadjar,Netherlands,1,4.0,3.0,1.0
+Isack Hadjar,Qatar,1,6.0,18.0,-12.0
+Isack Hadjar,Saudi Arabia,1,14.0,10.0,4.0
+Isack Hadjar,Singapore,1,8.0,11.0,-3.0
+Isack Hadjar,Spain,1,9.0,7.0,2.0
+Isack Hadjar,United States,1,20.0,16.0,4.0
+Jack Aitken,Sakhir,1,18.0,16.0,2.0
+Jack Doohan,Abu Dhabi,1,17.0,15.0,2.0
+Jack Doohan,Bahrain,1,11.0,14.0,-3.0
+Jack Doohan,China,1,18.0,13.0,5.0
+Jack Doohan,Japan,1,19.0,15.0,4.0
+Jack Doohan,Saudi Arabia,1,17.0,17.0,0.0
+Kevin Magnussen,Abu Dhabi,4,16.75,17.75,-1.0
+Kevin Magnussen,Australia,3,14.67,13.67,1.0
+Kevin Magnussen,Austria,3,12.67,11.33,1.33
+Kevin Magnussen,Azerbaijan,1,16.0,13.0,3.0
+Kevin Magnussen,Bahrain,4,14.25,11.75,2.5
+Kevin Magnussen,Belgium,4,16.25,15.5,0.75
+Kevin Magnussen,Canada,3,10.67,15.33,-4.67
+Kevin Magnussen,China,1,17.0,16.0,1.0
+Kevin Magnussen,Eifel,1,15.0,13.0,2.0
+Kevin Magnussen,Emilia Romagna,2,13.0,10.5,2.5
+Kevin Magnussen,Great Britain,2,17.0,11.0,6.0
+Kevin Magnussen,Hungary,4,15.75,14.5,1.25
+Kevin Magnussen,Italy,3,16.0,14.67,1.33
+Kevin Magnussen,Japan,3,16.67,14.0,2.67
+Kevin Magnussen,Las Vegas,2,10.0,12.5,-2.5
+Kevin Magnussen,Mexico,2,13.0,12.0,1.0
+Kevin Magnussen,Miami,3,12.67,15.0,-2.33
+Kevin Magnussen,Monaco,1,17.0,19.0,-2.0
+Kevin Magnussen,Netherlands,3,19.33,16.33,3.0
+Kevin Magnussen,Portugal,1,19.0,16.0,3.0
+Kevin Magnussen,Qatar,2,14.0,11.5,2.5
+Kevin Magnussen,Russia,1,18.0,12.0,6.0
+Kevin Magnussen,Sakhir,1,16.0,15.0,1.0
+Kevin Magnussen,Saudi Arabia,3,12.0,10.33,1.67
+Kevin Magnussen,Singapore,3,9.67,13.67,-4.0
+Kevin Magnussen,Spain,4,14.25,16.75,-2.5
+Kevin Magnussen,Styria,1,15.0,12.0,3.0
+Kevin Magnussen,Turkey,1,13.0,17.0,-4.0
+Kevin Magnussen,United States,3,12.67,11.33,1.33
+Kimi Antonelli,Abu Dhabi,1,14.0,15.0,-1.0
+Kimi Antonelli,Australia,1,16.0,4.0,12.0
+Kimi Antonelli,Azerbaijan,1,4.0,4.0,0.0
+Kimi Antonelli,Bahrain,1,5.0,11.0,-6.0
+Kimi Antonelli,Belgium,1,19.0,16.0,3.0
+Kimi Antonelli,Brazil,1,2.0,2.0,0.0
+Kimi Antonelli,Canada,1,4.0,3.0,1.0
+Kimi Antonelli,China,1,8.0,6.0,2.0
+Kimi Antonelli,Hungary,1,15.0,10.0,5.0
+Kimi Antonelli,Italy,1,6.0,9.0,-3.0
+Kimi Antonelli,Japan,1,6.0,6.0,0.0
+Kimi Antonelli,Las Vegas,1,17.0,3.0,14.0
+Kimi Antonelli,Mexico,1,6.0,6.0,0.0
+Kimi Antonelli,Miami,1,3.0,6.0,-3.0
+Kimi Antonelli,Monaco,1,15.0,18.0,-3.0
+Kimi Antonelli,Netherlands,1,11.0,16.0,-5.0
+Kimi Antonelli,Qatar,1,5.0,5.0,0.0
+Kimi Antonelli,Saudi Arabia,1,5.0,6.0,-1.0
+Kimi Antonelli,Singapore,1,4.0,5.0,-1.0
+Kimi Antonelli,United States,1,7.0,13.0,-6.0
+Kimi Raikkönen,70th Anniversary,1,20.0,15.0,5.0
+Kimi Raikkönen,Abu Dhabi,1,15.0,12.0,3.0
+Kimi Raikkönen,Austria,1,16.0,15.0,1.0
+Kimi Raikkönen,Azerbaijan,1,14.0,10.0,4.0
+Kimi Raikkönen,Bahrain,2,15.5,13.0,2.5
+Kimi Raikkönen,Belgium,2,18.0,15.0,3.0
+Kimi Raikkönen,Brazil,1,20.0,12.0,8.0
+Kimi Raikkönen,Eifel,1,19.0,12.0,7.0
+Kimi Raikkönen,Emilia Romagna,2,17.0,11.0,6.0
+Kimi Raikkönen,France,1,17.0,17.0,0.0
+Kimi Raikkönen,Great Britain,2,14.5,16.0,-1.5
+Kimi Raikkönen,Hungary,2,16.5,12.5,4.0
+Kimi Raikkönen,Italy,1,14.0,13.0,1.0
+Kimi Raikkönen,Mexico,1,10.0,8.0,2.0
+Kimi Raikkönen,Monaco,1,14.0,11.0,3.0
+Kimi Raikkönen,Portugal,1,16.0,11.0,5.0
+Kimi Raikkönen,Qatar,1,16.0,14.0,2.0
+Kimi Raikkönen,Russia,2,16.0,11.0,5.0
+Kimi Raikkönen,Sakhir,1,19.0,14.0,5.0
+Kimi Raikkönen,Saudi Arabia,1,12.0,15.0,-3.0
+Kimi Raikkönen,Spain,2,15.5,13.0,2.5
+Kimi Raikkönen,Styria,2,17.0,11.0,6.0
+Kimi Raikkönen,Turkey,2,12.5,13.5,-1.0
+Kimi Raikkönen,Tuscany,1,13.0,9.0,4.0
+Kimi Raikkönen,United States,1,15.0,13.0,2.0
+Lance Stroll,70th Anniversary,1,6.0,6.0,0.0
+Lance Stroll,Abu Dhabi,6,12.67,10.83,1.83
+Lance Stroll,Australia,4,11.75,7.0,4.75
+Lance Stroll,Austria,5,12.0,12.4,-0.4
+Lance Stroll,Azerbaijan,4,13.75,14.75,-1.0
+Lance Stroll,Bahrain,5,13.6,11.0,2.6
+Lance Stroll,Belgium,6,13.0,12.33,0.67
+Lance Stroll,Brazil,3,10.67,10.33,0.33
+Lance Stroll,Canada,4,14.75,10.75,4.0
+Lance Stroll,China,2,12.5,12.0,0.5
+Lance Stroll,Emilia Romagna,4,13.25,10.0,3.25
+Lance Stroll,Emilia-Romagna,1,8.0,15.0,-7.0
+Lance Stroll,France,2,17.0,10.0,7.0
+Lance Stroll,Great Britain,6,12.83,9.33,3.5
+Lance Stroll,Hungary,5,9.0,8.4,0.6
+Lance Stroll,Italy,5,14.0,12.6,1.4
+Lance Stroll,Japan,3,18.0,14.67,3.33
+Lance Stroll,Las Vegas,2,18.5,10.0,8.5
+Lance Stroll,Mexico,5,18.6,14.2,4.4
+Lance Stroll,Miami,4,14.25,13.75,0.5
+Lance Stroll,Monaco,4,15.75,12.75,3.0
+Lance Stroll,Netherlands,5,12.0,10.6,1.4
+Lance Stroll,Portugal,1,17.0,14.0,3.0
+Lance Stroll,Qatar,3,15.33,11.33,4.0
+Lance Stroll,Russia,1,7.0,11.0,-4.0
+Lance Stroll,Sakhir,1,10.0,3.0,7.0
+Lance Stroll,Saudi Arabia,3,15.67,13.33,2.33
+Lance Stroll,Singapore,3,14.33,11.0,3.33
+Lance Stroll,Spain,5,10.4,10.0,0.4
+Lance Stroll,Styria,2,10.5,7.5,3.0
+Lance Stroll,Turkey,2,4.5,9.0,-4.5
+Lance Stroll,United States,4,16.25,11.5,4.75
+Lando Norris,70th Anniversary,1,10.0,9.0,1.0
+Lando Norris,Abu Dhabi,6,3.67,4.5,-0.83
+Lando Norris,Australia,4,5.25,3.75,1.5
+Lando Norris,Austria,6,3.67,6.33,-2.67
+Lando Norris,Azerbaijan,5,9.8,6.8,3.0
+Lando Norris,Bahrain,6,8.83,8.17,0.67
+Lando Norris,Belgium,6,9.0,7.83,1.17
+Lando Norris,Brazil,4,3.25,4.75,-1.5
+Lando Norris,Canada,4,7.75,12.0,-4.25
+Lando Norris,China,2,3.5,2.0,1.5
+Lando Norris,Emilia Romagna,4,5.75,4.0,1.75
+Lando Norris,Emilia-Romagna,1,4.0,2.0,2.0
+Lando Norris,France,2,6.5,6.0,0.5
+Lando Norris,Great Britain,6,4.0,3.5,0.5
+Lando Norris,Hungary,5,3.8,5.0,-1.2
+Lando Norris,Italy,6,4.0,4.33,-0.33
+Lando Norris,Japan,4,4.5,4.75,-0.25
+Lando Norris,Las Vegas,1,6.0,6.0,0.0
+Lando Norris,Mexico,5,9.4,5.4,4.0
+Lando Norris,Miami,3,7.67,6.67,1.0
+Lando Norris,Monaco,5,5.0,4.6,0.4
+Lando Norris,Netherlands,5,5.0,8.6,-3.6
+Lando Norris,Portugal,2,7.5,9.0,-1.5
+Lando Norris,Qatar,4,4.75,6.5,-1.75
+Lando Norris,Russia,2,4.5,11.0,-6.5
+Lando Norris,Sakhir,1,15.0,10.0,5.0
+Lando Norris,Saudi Arabia,5,10.6,9.2,1.4
+Lando Norris,Singapore,4,4.0,2.5,1.5
+Lando Norris,Spain,6,5.67,7.83,-2.17
+Lando Norris,Styria,2,6.0,5.0,1.0
+Lando Norris,Turkey,2,10.5,7.5,3.0
+Lando Norris,Tuscany,1,11.0,6.0,5.0
+Lando Norris,United States,5,3.6,4.4,-0.8
+Lewis Hamilton,70th Anniversary,1,2.0,2.0,0.0
+Lewis Hamilton,Abu Dhabi,6,8.83,7.33,1.5
+Lewis Hamilton,Australia,3,5.33,5.33,0.0
+Lewis Hamilton,Austria,6,5.17,4.5,0.67
+Lewis Hamilton,Azerbaijan,5,9.0,8.4,0.6
+Lewis Hamilton,Bahrain,6,5.5,3.67,1.83
+Lewis Hamilton,Belgium,5,5.6,3.2,2.4
+Lewis Hamilton,Brazil,4,7.75,5.25,2.5
+Lewis Hamilton,Canada,4,4.75,4.0,0.75
+Lewis Hamilton,China,1,18.0,9.0,9.0
+Lewis Hamilton,Eifel,1,2.0,1.0,1.0
+Lewis Hamilton,Emilia Romagna,4,6.25,5.5,0.75
+Lewis Hamilton,Emilia-Romagna,1,12.0,4.0,8.0
+Lewis Hamilton,France,2,3.0,2.0,1.0
+Lewis Hamilton,Great Britain,6,3.67,2.17,1.5
+Lewis Hamilton,Hungary,6,4.5,4.0,0.5
+Lewis Hamilton,Italy,5,8.8,5.8,3.0
+Lewis Hamilton,Japan,4,7.0,6.5,0.5
+Lewis Hamilton,Las Vegas,3,13.0,5.67,7.33
+Lewis Hamilton,Mexico,5,4.0,3.6,0.4
+Lewis Hamilton,Miami,4,9.75,6.5,3.25
+Lewis Hamilton,Monaco,5,6.8,6.2,0.6
+Lewis Hamilton,Netherlands,4,8.25,5.0,3.25
+Lewis Hamilton,Portugal,2,1.5,1.0,0.5
+Lewis Hamilton,Qatar,3,8.0,8.33,-0.33
+Lewis Hamilton,Russia,2,2.5,2.0,0.5
+Lewis Hamilton,Saudi Arabia,5,7.6,6.4,1.2
+Lewis Hamilton,Singapore,4,4.25,6.5,-2.25
+Lewis Hamilton,Spain,6,3.33,3.0,0.33
+Lewis Hamilton,Styria,2,1.5,1.5,0.0
+Lewis Hamilton,Turkey,2,8.5,3.0,5.5
+Lewis Hamilton,Tuscany,1,1.0,1.0,0.0
+Lewis Hamilton,United States,3,3.33,2.67,0.67
+Liam Lawson,Abu Dhabi,2,12.5,17.5,-5.0
+Liam Lawson,Austria,1,6.0,6.0,0.0
+Liam Lawson,Azerbaijan,1,3.0,5.0,-2.0
+Liam Lawson,Bahrain,1,17.0,16.0,1.0
+Liam Lawson,Belgium,1,9.0,8.0,1.0
+Liam Lawson,Brazil,2,6.0,8.0,-2.0
+Liam Lawson,China,1,20.0,12.0,8.0
+Liam Lawson,Emilia-Romagna,1,15.0,14.0,1.0
+Liam Lawson,Hungary,1,9.0,8.0,1.0
+Liam Lawson,Italy,2,15.0,12.5,2.5
+Liam Lawson,Japan,2,12.0,14.0,-2.0
+Liam Lawson,Las Vegas,2,10.0,15.0,-5.0
+Liam Lawson,Mexico,1,12.0,16.0,-4.0
+Liam Lawson,Monaco,1,9.0,8.0,1.0
+Liam Lawson,Netherlands,2,13.5,12.5,1.0
+Liam Lawson,Qatar,3,15.33,13.33,2.0
+Liam Lawson,Saudi Arabia,1,12.0,12.0,0.0
+Liam Lawson,Singapore,2,11.0,12.0,-1.0
+Liam Lawson,Spain,1,13.0,11.0,2.0
+Liam Lawson,United States,2,15.5,10.0,5.5
+Logan Sargeant,Abu Dhabi,1,20.0,16.0,4.0
+Logan Sargeant,Australia,1,18.0,16.0,2.0
+Logan Sargeant,Austria,2,18.5,16.0,2.5
+Logan Sargeant,Azerbaijan,1,14.0,16.0,-2.0
+Logan Sargeant,Bahrain,2,17.0,16.0,1.0
+Logan Sargeant,Belgium,2,18.0,17.0,1.0
+Logan Sargeant,Brazil,1,19.0,11.0,8.0
+Logan Sargeant,China,1,20.0,17.0,3.0
+Logan Sargeant,Emilia Romagna,1,19.0,17.0,2.0
+Logan Sargeant,Great Britain,2,13.0,11.0,2.0
+Logan Sargeant,Hungary,2,17.0,17.5,-0.5
+Logan Sargeant,Italy,1,15.0,13.0,2.0
+Logan Sargeant,Japan,1,19.0,17.0,2.0
+Logan Sargeant,Las Vegas,1,6.0,16.0,-10.0
+Logan Sargeant,Mexico,1,19.0,16.0,3.0
+Logan Sargeant,Miami,1,20.0,20.0,0.0
+Logan Sargeant,Monaco,2,15.5,16.5,-1.0
+Logan Sargeant,Netherlands,1,18.0,16.0,2.0
+Logan Sargeant,Saudi Arabia,2,19.5,15.0,4.5
+Logan Sargeant,Singapore,1,18.0,14.0,4.0
+Logan Sargeant,Spain,2,19.5,20.0,-0.5
+Logan Sargeant,United States,1,16.0,10.0,6.0
+Max Verstappen,70th Anniversary,1,4.0,1.0,3.0
+Max Verstappen,Abu Dhabi,6,1.5,1.83,-0.33
+Max Verstappen,Australia,2,2.0,1.5,0.5
+Max Verstappen,Austria,4,1.0,2.25,-1.25
+Max Verstappen,Azerbaijan,5,3.0,5.4,-2.4
+Max Verstappen,Bahrain,6,2.5,5.17,-2.67
+Max Verstappen,Belgium,6,6.5,2.33,4.17
+Max Verstappen,Brazil,5,8.4,2.6,5.8
+Max Verstappen,Canada,4,1.5,1.25,0.25
+Max Verstappen,China,2,2.5,2.5,0.0
+Max Verstappen,Eifel,1,3.0,2.0,1.0
+Max Verstappen,Emilia Romagna,3,1.33,1.0,0.33
+Max Verstappen,Emilia-Romagna,1,2.0,1.0,1.0
+Max Verstappen,France,2,1.5,1.0,0.5
+Max Verstappen,Great Britain,5,2.2,3.4,-1.2
+Max Verstappen,Hungary,6,5.5,4.5,1.0
+Max Verstappen,Italy,4,4.25,2.25,2.0
+Max Verstappen,Japan,4,1.0,1.0,0.0
+Max Verstappen,Las Vegas,3,3.0,2.33,0.67
+Max Verstappen,Mexico,5,2.8,2.4,0.4
+Max Verstappen,Miami,4,3.5,2.0,1.5
+Max Verstappen,Monaco,5,3.4,3.0,0.4
+Max Verstappen,Netherlands,5,1.6,1.4,0.2
+Max Verstappen,Portugal,2,3.0,2.5,0.5
+Max Verstappen,Qatar,4,3.25,1.25,2.0
+Max Verstappen,Russia,2,11.0,2.0,9.0
+Max Verstappen,Saudi Arabia,5,4.8,1.6,3.2
+Max Verstappen,Singapore,4,5.75,4.0,1.75
+Max Verstappen,Spain,6,2.17,2.83,-0.67
+Max Verstappen,Styria,2,1.5,2.0,-0.5
+Max Verstappen,Turkey,2,2.0,4.0,-2.0
+Max Verstappen,United States,5,2.4,1.4,1.0
+Mick Schumacher,Abu Dhabi,2,15.5,15.0,0.5
+Mick Schumacher,Australia,1,15.0,13.0,2.0
+Mick Schumacher,Austria,2,14.0,12.0,2.0
+Mick Schumacher,Azerbaijan,2,18.5,13.5,5.0
+Mick Schumacher,Bahrain,2,15.0,13.5,1.5
+Mick Schumacher,Belgium,2,18.0,16.5,1.5
+Mick Schumacher,Brazil,2,15.0,15.5,-0.5
+Mick Schumacher,Emilia Romagna,2,14.0,16.5,-2.5
+Mick Schumacher,France,2,16.0,17.0,-1.0
+Mick Schumacher,Great Britain,2,18.5,13.0,5.5
+Mick Schumacher,Hungary,2,17.5,13.0,4.5
+Mick Schumacher,Italy,2,17.5,13.5,4.0
+Mick Schumacher,Japan,1,15.0,17.0,-2.0
+Mick Schumacher,Mexico,1,15.0,16.0,-1.0
+Mick Schumacher,Miami,1,15.0,15.0,0.0
+Mick Schumacher,Monaco,1,20.0,18.0,2.0
+Mick Schumacher,Netherlands,2,12.5,15.5,-3.0
+Mick Schumacher,Portugal,1,19.0,17.0,2.0
+Mick Schumacher,Qatar,1,19.0,16.0,3.0
+Mick Schumacher,Singapore,1,12.0,13.0,-1.0
+Mick Schumacher,Spain,2,14.0,16.0,-2.0
+Mick Schumacher,Styria,1,19.0,16.0,3.0
+Mick Schumacher,Turkey,1,14.0,19.0,-5.0
+Mick Schumacher,United States,2,16.0,15.5,0.5
+Nicholas Latifi,70th Anniversary,1,18.0,19.0,-1.0
+Nicholas Latifi,Abu Dhabi,2,19.0,18.0,1.0
+Nicholas Latifi,Australia,1,18.0,16.0,2.0
+Nicholas Latifi,Austria,2,19.0,13.5,5.5
+Nicholas Latifi,Azerbaijan,2,17.0,15.5,1.5
+Nicholas Latifi,Bahrain,3,19.0,16.0,3.0
+Nicholas Latifi,Belgium,3,13.33,14.33,-1.0
+Nicholas Latifi,Brazil,2,17.0,16.0,1.0
+Nicholas Latifi,Canada,1,18.0,16.0,2.0
+Nicholas Latifi,Eifel,1,18.0,14.0,4.0
+Nicholas Latifi,Emilia Romagna,2,19.0,13.5,5.5
+Nicholas Latifi,France,1,16.0,18.0,-2.0
+Nicholas Latifi,Great Britain,3,15.0,13.67,1.33
+Nicholas Latifi,Hungary,3,17.33,14.67,2.67
+Nicholas Latifi,Italy,3,14.33,12.33,2.0
+Nicholas Latifi,Japan,1,19.0,9.0,10.0
+Nicholas Latifi,Mexico,2,15.5,17.5,-2.0
+Nicholas Latifi,Miami,1,19.0,14.0,5.0
+Nicholas Latifi,Monaco,2,18.5,15.0,3.5
+Nicholas Latifi,Netherlands,2,19.5,17.0,2.5
+Nicholas Latifi,Portugal,2,19.0,18.0,1.0
+Nicholas Latifi,Russia,2,19.0,17.5,1.5
+Nicholas Latifi,Saudi Arabia,1,16.0,12.0,4.0
+Nicholas Latifi,Spain,3,19.0,16.67,2.33
+Nicholas Latifi,Styria,2,17.0,17.0,0.0
+Nicholas Latifi,Turkey,1,15.0,17.0,-2.0
+Nicholas Latifi,United States,2,15.5,16.0,-0.5
+Nico Hulkenberg,70th Anniversary,1,3.0,7.0,-4.0
+Nico Hulkenberg,Abu Dhabi,3,11.0,10.67,0.33
+Nico Hulkenberg,Australia,3,14.33,7.67,6.67
+Nico Hulkenberg,Austria,2,14.5,7.5,7.0
+Nico Hulkenberg,Azerbaijan,3,16.33,14.67,1.67
+Nico Hulkenberg,Bahrain,3,12.33,16.0,-3.67
+Nico Hulkenberg,Belgium,3,16.67,16.0,0.67
+Nico Hulkenberg,Brazil,2,41.0,10.5,30.5
+Nico Hulkenberg,Canada,3,11.0,11.33,-0.33
+Nico Hulkenberg,China,2,10.5,12.5,-2.0
+Nico Hulkenberg,Eifel,1,20.0,8.0,12.0
+Nico Hulkenberg,Emilia Romagna,1,10.0,11.0,-1.0
+Nico Hulkenberg,Emilia-Romagna,1,17.0,12.0,5.0
+Nico Hulkenberg,Great Britain,3,12.0,7.33,4.67
+Nico Hulkenberg,Hungary,3,13.0,13.33,-0.33
+Nico Hulkenberg,Italy,2,11.5,17.0,-5.5
+Nico Hulkenberg,Japan,3,15.33,13.67,1.67
+Nico Hulkenberg,Las Vegas,3,11.0,11.33,-0.33
+Nico Hulkenberg,Mexico,2,11.0,11.0,0.0
+Nico Hulkenberg,Miami,3,12.33,13.33,-1.0
+Nico Hulkenberg,Monaco,2,15.5,16.5,-1.0
+Nico Hulkenberg,Netherlands,3,14.33,12.33,2.0
+Nico Hulkenberg,Qatar,1,14.0,16.0,-2.0
+Nico Hulkenberg,Saudi Arabia,4,15.0,12.25,2.75
+Nico Hulkenberg,Singapore,3,8.67,14.0,-5.33
+Nico Hulkenberg,Spain,3,11.67,10.33,1.33
+Nico Hulkenberg,United States,3,13.33,9.0,4.33
+Nikita Mazepin,Austria,1,20.0,19.0,1.0
+Nikita Mazepin,Azerbaijan,1,18.0,14.0,4.0
+Nikita Mazepin,Belgium,1,18.0,17.0,1.0
+Nikita Mazepin,Brazil,1,19.0,17.0,2.0
+Nikita Mazepin,Emilia Romagna,1,19.0,17.0,2.0
+Nikita Mazepin,France,1,18.0,20.0,-2.0
+Nikita Mazepin,Great Britain,1,19.0,17.0,2.0
+Nikita Mazepin,Mexico,1,15.0,18.0,-3.0
+Nikita Mazepin,Monaco,1,19.0,17.0,2.0
+Nikita Mazepin,Portugal,1,20.0,19.0,1.0
+Nikita Mazepin,Qatar,1,20.0,18.0,2.0
+Nikita Mazepin,Russia,1,15.0,18.0,-3.0
+Nikita Mazepin,Spain,1,20.0,19.0,1.0
+Nikita Mazepin,Styria,1,20.0,18.0,2.0
+Nikita Mazepin,Turkey,1,18.0,20.0,-2.0
+Nikita Mazepin,United States,1,17.0,17.0,0.0
+Nyck De Vries,Australia,1,15.0,15.0,0.0
+Nyck De Vries,Austria,1,20.0,17.0,3.0
+Nyck De Vries,Bahrain,1,19.0,14.0,5.0
+Nyck De Vries,Canada,1,17.0,18.0,-1.0
+Nyck De Vries,Great Britain,1,18.0,17.0,1.0
+Nyck De Vries,Italy,1,8.0,9.0,-1.0
+Nyck De Vries,Miami,1,15.0,18.0,-3.0
+Nyck De Vries,Monaco,1,12.0,12.0,0.0
+Nyck De Vries,Saudi Arabia,1,18.0,14.0,4.0
+Nyck De Vries,Spain,1,14.0,14.0,0.0
+Oliver Bearman,Abu Dhabi,1,11.0,12.0,-1.0
+Oliver Bearman,Australia,1,20.0,14.0,6.0
+Oliver Bearman,Austria,1,15.0,11.0,4.0
+Oliver Bearman,Azerbaijan,2,12.5,11.0,1.5
+Oliver Bearman,Bahrain,1,20.0,10.0,10.0
+Oliver Bearman,Belgium,1,12.0,11.0,1.0
+Oliver Bearman,Brazil,2,11.5,9.0,2.5
+Oliver Bearman,Canada,1,13.0,11.0,2.0
+Oliver Bearman,China,1,17.0,8.0,9.0
+Oliver Bearman,Emilia-Romagna,1,19.0,17.0,2.0
+Oliver Bearman,Great Britain,1,18.0,11.0,7.0
+Oliver Bearman,Italy,1,11.0,12.0,-1.0
+Oliver Bearman,Japan,1,10.0,10.0,0.0
+Oliver Bearman,Las Vegas,1,14.0,10.0,4.0
+Oliver Bearman,Mexico,1,9.0,4.0,5.0
+Oliver Bearman,Monaco,1,20.0,12.0,8.0
+Oliver Bearman,Netherlands,1,20.0,6.0,14.0
+Oliver Bearman,Saudi Arabia,2,13.0,10.0,3.0
+Oliver Bearman,Singapore,1,9.0,9.0,0.0
+Oliver Bearman,Spain,1,14.0,17.0,-3.0
+Oliver Bearman,United States,1,8.0,9.0,-1.0
+Oscar Piastri,Abu Dhabi,3,2.67,6.0,-3.33
+Oscar Piastri,Australia,3,7.67,7.0,0.67
+Oscar Piastri,Austria,3,7.67,6.67,1.0
+Oscar Piastri,Azerbaijan,2,6.0,6.0,0.0
+Oscar Piastri,Bahrain,2,4.5,4.5,0.0
+Oscar Piastri,Belgium,2,3.5,1.5,2.0
+Oscar Piastri,Brazil,3,7.33,9.0,-1.67
+Oscar Piastri,Canada,3,5.0,6.67,-1.67
+Oscar Piastri,China,2,3.0,4.5,-1.5
+Oscar Piastri,Emilia Romagna,1,5.0,4.0,1.0
+Oscar Piastri,Emilia-Romagna,1,1.0,3.0,-2.0
+Oscar Piastri,Great Britain,3,3.33,3.33,0.0
+Oscar Piastri,Hungary,3,2.67,2.67,0.0
+Oscar Piastri,Italy,3,4.0,5.67,-1.67
+Oscar Piastri,Japan,3,3.67,4.67,-1.0
+Oscar Piastri,Las Vegas,2,13.0,8.5,4.5
+Oscar Piastri,Mexico,3,10.33,7.0,3.33
+Oscar Piastri,Miami,3,9.67,11.0,-1.33
+Oscar Piastri,Monaco,3,5.33,5.0,0.33
+Oscar Piastri,Netherlands,3,4.0,4.67,-0.67
+Oscar Piastri,Qatar,3,3.67,2.33,1.33
+Oscar Piastri,Saudi Arabia,3,5.0,6.67,-1.67
+Oscar Piastri,Singapore,3,8.33,4.67,3.67
+Oscar Piastri,Spain,3,6.33,7.0,-0.67
+Oscar Piastri,United States,2,5.5,5.0,0.5
+Pierre Gasly,70th Anniversary,1,7.0,11.0,-4.0
+Pierre Gasly,Abu Dhabi,6,12.0,11.0,1.0
+Pierre Gasly,Australia,4,11.5,11.5,0.0
+Pierre Gasly,Austria,6,10.67,10.67,0.0
+Pierre Gasly,Azerbaijan,5,12.6,10.4,2.2
+Pierre Gasly,Bahrain,5,11.4,11.4,0.0
+Pierre Gasly,Belgium,6,10.5,9.5,1.0
+Pierre Gasly,Brazil,5,10.8,8.2,2.6
+Pierre Gasly,Canada,4,16.25,12.5,3.75
+Pierre Gasly,China,1,15.0,13.0,2.0
+Pierre Gasly,Eifel,1,12.0,6.0,6.0
+Pierre Gasly,Emilia Romagna,3,12.33,11.67,0.67
+Pierre Gasly,Emilia-Romagna,1,10.0,13.0,-3.0
+Pierre Gasly,France,2,10.0,9.5,0.5
+Pierre Gasly,Great Britain,4,10.0,10.5,-0.5
+Pierre Gasly,Hungary,3,13.67,12.0,1.67
+Pierre Gasly,Italy,5,11.4,11.0,0.4
+Pierre Gasly,Japan,4,15.0,14.25,0.75
+Pierre Gasly,Las Vegas,2,7.0,12.0,-5.0
+Pierre Gasly,Mexico,5,11.2,10.2,1.0
+Pierre Gasly,Miami,3,12.33,11.0,1.33
+Pierre Gasly,Monaco,4,10.0,8.5,1.5
+Pierre Gasly,Netherlands,5,10.0,8.8,1.2
+Pierre Gasly,Portugal,2,9.0,7.5,1.5
+Pierre Gasly,Qatar,4,7.25,11.0,-3.75
+Pierre Gasly,Russia,2,10.0,11.0,-1.0
+Pierre Gasly,Sakhir,1,9.0,11.0,-2.0
+Pierre Gasly,Saudi Arabia,3,8.0,7.67,0.33
+Pierre Gasly,Singapore,4,14.0,13.0,1.0
+Pierre Gasly,Spain,6,10.17,9.83,0.33
+Pierre Gasly,Styria,1,7.0,15.0,-8.0
+Pierre Gasly,Turkey,2,11.5,9.5,2.0
+Pierre Gasly,United States,4,9.5,12.75,-3.25
+Pietro Fittipaldi,Abu Dhabi,1,17.0,19.0,-2.0
+Pietro Fittipaldi,Sakhir,1,20.0,17.0,3.0
+Robert Kubica,Italy,1,17.0,14.0,3.0
+Robert Kubica,Netherlands,1,16.0,15.0,1.0
+Romain Grosjean,70th Anniversary,1,13.0,16.0,-3.0
+Romain Grosjean,Belgium,1,17.0,15.0,2.0
+Romain Grosjean,Eifel,1,16.0,9.0,7.0
+Romain Grosjean,Emilia Romagna,1,16.0,14.0,2.0
+Romain Grosjean,Great Britain,1,17.0,16.0,1.0
+Romain Grosjean,Hungary,1,18.0,16.0,2.0
+Romain Grosjean,Italy,1,16.0,12.0,4.0
+Romain Grosjean,Portugal,1,18.0,17.0,1.0
+Romain Grosjean,Russia,1,16.0,17.0,-1.0
+Romain Grosjean,Spain,1,17.0,19.0,-2.0
+Romain Grosjean,Styria,1,20.0,13.0,7.0
+Romain Grosjean,Tuscany,1,15.0,12.0,3.0
+Sebastian Vettel,70th Anniversary,1,11.0,12.0,-1.0
+Sebastian Vettel,Abu Dhabi,3,12.33,11.67,0.67
+Sebastian Vettel,Austria,3,13.33,14.67,-1.33
+Sebastian Vettel,Azerbaijan,2,10.0,4.0,6.0
+Sebastian Vettel,Bahrain,2,15.5,14.0,1.5
+Sebastian Vettel,Belgium,3,9.67,8.67,1.0
+Sebastian Vettel,Brazil,2,9.0,11.0,-2.0
+Sebastian Vettel,Canada,1,16.0,12.0,4.0
+Sebastian Vettel,Eifel,1,11.0,11.0,0.0
+Sebastian Vettel,Emilia Romagna,3,13.33,11.67,1.67
+Sebastian Vettel,France,2,12.0,10.0,2.0
+Sebastian Vettel,Great Britain,2,14.0,9.5,4.5
+Sebastian Vettel,Hungary,2,11.5,8.0,3.5
+Sebastian Vettel,Italy,1,11.0,12.0,-1.0
+Sebastian Vettel,Japan,1,9.0,6.0,3.0
+Sebastian Vettel,Mexico,2,12.5,10.5,2.0
+Sebastian Vettel,Miami,1,13.0,17.0,-4.0
+Sebastian Vettel,Monaco,2,8.5,7.5,1.0
+Sebastian Vettel,Netherlands,2,17.0,13.5,3.5
+Sebastian Vettel,Portugal,2,12.5,11.5,1.0
+Sebastian Vettel,Qatar,1,10.0,10.0,0.0
+Sebastian Vettel,Russia,2,12.0,12.5,-0.5
+Sebastian Vettel,Sakhir,1,13.0,12.0,1.0
+Sebastian Vettel,Singapore,1,13.0,8.0,5.0
+Sebastian Vettel,Spain,3,13.33,10.33,3.0
+Sebastian Vettel,Styria,1,14.0,12.0,2.0
+Sebastian Vettel,Turkey,2,10.5,10.5,0.0
+Sebastian Vettel,Tuscany,1,14.0,10.0,4.0
+Sebastian Vettel,United States,2,14.0,9.0,5.0
+Sergio Perez,Abu Dhabi,3,5.0,7.33,-2.33
+Sergio Perez,Australia,3,9.67,4.0,5.67
+Sergio Perez,Austria,4,8.0,5.5,2.5
+Sergio Perez,Azerbaijan,4,3.75,5.25,-1.5
+Sergio Perez,Bahrain,5,5.4,9.0,-3.6
+Sergio Perez,Belgium,5,4.2,8.0,-3.8
+Sergio Perez,Brazil,4,7.25,6.5,0.75
+Sergio Perez,Canada,1,12.0,6.0,6.0
+Sergio Perez,China,1,2.0,3.0,-1.0
+Sergio Perez,Eifel,1,9.0,4.0,5.0
+Sergio Perez,Emilia Romagna,4,6.75,6.75,0.0
+Sergio Perez,France,2,3.5,3.5,0.0
+Sergio Perez,Great Britain,4,14.75,10.25,4.5
+Sergio Perez,Hungary,4,10.0,5.5,4.5
+Sergio Perez,Italy,5,7.6,6.2,1.4
+Sergio Perez,Japan,2,3.0,2.0,1.0
+Sergio Perez,Las Vegas,2,13.0,6.5,6.5
+Sergio Perez,Mexico,3,8.67,7.67,1.0
+Sergio Perez,Miami,3,3.0,3.33,-0.33
+Sergio Perez,Monaco,3,10.67,7.0,3.67
+Sergio Perez,Netherlands,4,9.25,5.75,3.5
+Sergio Perez,Portugal,2,4.5,5.5,-1.0
+Sergio Perez,Qatar,2,15.5,7.0,8.5
+Sergio Perez,Russia,2,6.0,6.5,-0.5
+Sergio Perez,Sakhir,1,5.0,1.0,4.0
+Sergio Perez,Saudi Arabia,3,1.67,2.33,-0.67
+Sergio Perez,Singapore,3,9.33,6.33,3.0
+Sergio Perez,Spain,5,7.8,4.8,3.0
+Sergio Perez,Styria,2,10.5,5.0,5.5
+Sergio Perez,Turkey,2,4.5,2.5,2.0
+Sergio Perez,Tuscany,1,7.0,5.0,2.0
+Sergio Perez,United States,4,7.5,4.5,3.0
+Valtteri Bottas,70th Anniversary,1,1.0,3.0,-2.0
+Valtteri Bottas,Abu Dhabi,4,11.0,10.5,0.5
+Valtteri Bottas,Australia,3,14.67,11.0,3.67
+Valtteri Bottas,Austria,5,11.6,9.0,2.6
+Valtteri Bottas,Azerbaijan,4,13.5,14.25,-0.75
+Valtteri Bottas,Bahrain,5,7.8,8.8,-1.0
+Valtteri Bottas,Belgium,4,10.5,10.25,0.25
+Valtteri Bottas,Brazil,3,8.67,8.33,0.33
+Valtteri Bottas,Canada,3,14.67,10.0,4.67
+Valtteri Bottas,Emilia Romagna,3,8.0,8.33,-0.33
+Valtteri Bottas,France,2,7.0,9.0,-2.0
+Valtteri Bottas,Great Britain,4,10.25,10.25,0.0
+Valtteri Bottas,Hungary,4,7.25,12.75,-5.5
+Valtteri Bottas,Italy,5,13.8,9.4,4.4
+Valtteri Bottas,Japan,2,12.5,14.5,-2.0
+Valtteri Bottas,Las Vegas,2,13.0,17.5,-4.5
+Valtteri Bottas,Mexico,4,7.75,13.5,-5.75
+Valtteri Bottas,Miami,3,10.33,12.0,-1.67
+Valtteri Bottas,Monaco,3,14.67,11.0,3.67
+Valtteri Bottas,Netherlands,3,12.33,12.0,0.33
+Valtteri Bottas,Portugal,2,1.5,2.5,-1.0
+Valtteri Bottas,Qatar,2,11.0,9.5,1.5
+Valtteri Bottas,Russia,2,9.5,3.0,6.5
+Valtteri Bottas,Sakhir,1,1.0,8.0,-7.0
+Valtteri Bottas,Saudi Arabia,3,10.67,12.67,-2.0
+Valtteri Bottas,Singapore,2,17.0,13.5,3.5
+Valtteri Bottas,Spain,5,8.0,9.4,-1.4
+Valtteri Bottas,Styria,2,4.5,2.5,2.0
+Valtteri Bottas,Turkey,2,5.0,7.5,-2.5
+Valtteri Bottas,Tuscany,1,2.0,2.0,0.0
+Valtteri Bottas,United States,3,12.67,11.67,1.0
+Yuki Tsunoda,Abu Dhabi,5,9.2,9.8,-0.6
+Yuki Tsunoda,Australia,4,9.5,11.0,-1.5
+Yuki Tsunoda,Austria,5,14.2,15.4,-1.2
+Yuki Tsunoda,Azerbaijan,4,7.25,9.0,-1.75
+Yuki Tsunoda,Bahrain,5,12.8,10.2,2.6
+Yuki Tsunoda,Belgium,5,14.8,13.4,1.4
+Yuki Tsunoda,Brazil,5,14.2,13.0,1.2
+Yuki Tsunoda,Canada,3,15.0,13.33,1.67
+Yuki Tsunoda,China,1,9.0,16.0,-7.0
+Yuki Tsunoda,Emilia Romagna,3,13.0,9.67,3.33
+Yuki Tsunoda,Emilia-Romagna,1,20.0,10.0,10.0
+Yuki Tsunoda,France,1,20.0,13.0,7.0
+Yuki Tsunoda,Great Britain,4,13.25,13.75,-0.5
+Yuki Tsunoda,Hungary,5,15.8,13.2,2.6
+Yuki Tsunoda,Italy,2,14.5,13.5,1.0
+Yuki Tsunoda,Japan,4,11.5,11.75,-0.25
+Yuki Tsunoda,Las Vegas,3,15.67,13.0,2.67
+Yuki Tsunoda,Mexico,2,14.0,11.5,2.5
+Yuki Tsunoda,Miami,4,11.5,10.0,1.5
+Yuki Tsunoda,Monaco,5,11.2,14.6,-3.4
+Yuki Tsunoda,Netherlands,3,13.33,13.67,-0.33
+Yuki Tsunoda,Portugal,1,14.0,15.0,-1.0
+Yuki Tsunoda,Qatar,4,12.0,12.75,-0.75
+Yuki Tsunoda,Russia,1,12.0,17.0,-5.0
+Yuki Tsunoda,Saudi Arabia,3,11.0,13.33,-2.33
+Yuki Tsunoda,Singapore,2,10.5,12.0,-1.5
+Yuki Tsunoda,Spain,4,16.0,13.5,2.5
+Yuki Tsunoda,Styria,1,11.0,10.0,1.0
+Yuki Tsunoda,Turkey,1,9.0,14.0,-5.0
+Yuki Tsunoda,United States,5,12.6,9.6,3.0
